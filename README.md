@@ -33,10 +33,10 @@ This website offers users the following:
 ---
 
 ## 🌍 Jonli sayt / Live Demo
-🔗 [Saytni ko‘rish / View Website](https://techwebby.uz/)
+🔗 [Saytni ko‘rish / View Website](https://techwebby-official.vercel.app/)
 
 ---
 
 ## 👨‍💻 Muallif / Author
-**Shokhjahon Qalandarov** — Front-End dasturchi & [TechWebby](https://www.techWebby) asoschisi  
+**Shokhjahon Qalandarov** — Front-End dasturchi & [TechWebby](https://techwebby-official.vercel.app/) asoschisi  
 > “Har bir loyiha — yangi bilim sari qadam.” / "Building knowledge, one project at a time."
